@@ -1,5 +1,6 @@
 // g++ lec.cpp -o lec
-/*# include <iostream>
+/*
+# include <iostream>
 using namespace std;
 int main() {
     string name;
@@ -9,11 +10,11 @@ int main() {
     return 0;
 }
 */
-#include <iostream>
+/* #include <iostream>
 using namespace std;
 int main()
 {
-    int i, sum = 0, max;
+    int i, max;
     int A[5] = {2, 4, 6, 8, 10};
     max = A[0];
     for (int i = 0; i < 5; i++)
@@ -28,4 +29,4 @@ int main()
         cout << "The maximum value in the array is: " << max << endl;
         return 0;
     }
-}
+} */
