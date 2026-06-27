@@ -18,7 +18,7 @@ int main()
     for (int i = 0; i < 5; i++)
     {
         sum += A[i];
-        cout << "A[" << i << "] = " << A[i] << endl;
+        cout << "sum =" << sum << endl;
     }
     return 0;
 }
