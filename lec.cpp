@@ -13,12 +13,19 @@ int main() {
 using namespace std;
 int main()
 {
-    int i, sum = 0;
+    int i, sum = 0, max;
     int A[5] = {2, 4, 6, 8, 10};
+    max = A[0];
     for (int i = 0; i < 5; i++)
     {
-        sum += A[i];
-        cout << "sum =" << sum << endl;
+        for (i = 1; i < 5; i++)
+        {
+            if (A[i] > max)
+            {
+                max = A[i];
+            }
+        }
+        cout << "The maximum value in the array is: " << max << endl;
+        return 0;
     }
-    return 0;
 }
