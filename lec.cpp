@@ -30,3 +30,19 @@ int main()
         return 0;
     }
 } */
+#include <iostream>
+using namespace std;
+int main()
+{
+    int i, Key;
+    int A[7] = {2, 5, 8, 9, 6, 3, 1};
+    cin >> Key;
+    cout << "enter the Key value to search: ";
+    for (int i = 0; i < 7; i++)
+    {
+        if (Key == A[i])
+        {
+            cout << "Key found at index: " << i << endl;
+        }
+    }
+}
