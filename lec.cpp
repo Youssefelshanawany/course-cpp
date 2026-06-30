@@ -1,4 +1,4 @@
-// g++ lec.cpp -o lec
+// g++ lec.cpp -o lec; ./lec
 /*
 # include <iostream>
 using namespace std;
@@ -36,8 +36,8 @@ int main()
 {
     int i, Key;
     int A[7] = {2, 5, 8, 9, 6, 3, 1};
-    cin >> Key;
     cout << "enter the Key value to search: ";
+    cin >> Key;
     for (int i = 0; i < 7; i++)
     {
         if (Key == A[i])
